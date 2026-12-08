@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mammas Pizaria</title>
+  <link rel="icon" type="image/x-icon" href="favicon.jpg">
+</head>
+<body>
+<!-- Kommentera gärna i din kod-->
+
+<div class="header">
+  <h1>Mammas Pizaria</h1>
+ 
+</div>
+
+<div class="topnav">
+  <a href="index.html">Hem</a>
+  <a href="Meny.html">Meny</a>
+  <a href="Om.html">Om oss</a>
+  <a href="Hitta.html">Hitta oss</a>
+  <a href="Boka.html" style="float:right">Boka nu!</a>
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card">
+      <h2>Hitta oss </h2>
+      <h5>finns på på maps</h5>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2098.0973131529568!2d12.295026876286961!3d58.273650574120346!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46453d52be05fef3%3A0xc6544015d5be256a!2sSl%C3%A4ttbergsskolan!5e0!3m2!1ssv!2sse!4v1796134820398!5m2!1ssv!2sse" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>      
+      <p>vi ligger vid höger av slättbergskolan</p>
+    </div>
+  </div>
+  <div class="rightcolumn">
+    <div class="card">
+      <h2>Dina Chefs</h2>
+      <img src="logotype.png" alt="the logo, a writen Mammas Pizaria med en bild av en rinade pizza sclise" style="height: 150px;">
+      <p>varenda en av maten som serveeras är gjorde av menniskor som har arbetat MINST 10 år i matrelaterade jobb</p>
+    </div>
+    <div class="card">
+      <h3>Sugen på något sött?</h3>
+      <img src="dessert-2.jpg" alt="slushy" style="height: 100px;">
+      <br>
+      <img src="dessert-3.jpg" alt="kladdkaka" style="height: 100px;">
+      <br>
+      <img src="dessert-4.jpg" alt="glass" style="height: 100px;">
+
+    </div>
+    <div class="card">
+      <h3>Följ mig</h3>
+      <p>Följ mig på sociala medier för att få rabbatkåder för framtida köp.</p>
+      
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <h2><img src="socm.png" alt="social media" ></h2> <p>drotningsgatan 27 telefån 094294829</p>
+  <p>öppen tider mellan 8-16 på vardagar
+    	Mammas Pizaria &copy;
+  </p>
+</div>
+
+</body>
+</html>
+
