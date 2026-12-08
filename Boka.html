@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mammas Pizaria</title>
+  <link rel="icon" type="image/x-icon" href="favicon.jpg">
+<style>
+/* Kommentera gärna i css!!! */
+* {
+  box-sizing: border-box;
+}
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #8a3434;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+body {
+  font-family: Arial;
+  padding: 10px;
+  background: #8a3434;
+}
+
+/* Kommentera gärna i css!!! */
+.header {
+  padding: 30px;
+  text-align: center;
+  background-image: url("bord1.JPG");
+}
+
+.header h1 {
+  font-size: 50px;
+}
+
+/* Style the top navigation bar */
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+}
+
+/* Style the topnav links */
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Change color on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  background-color: #f1f1f1;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* Clear floats after the columns */
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+  margin-top: 20px;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}
+
+/* Responsive layout - when the screen is less than 400px wide, make the navigation links stack on top of each other instead of next to each other */
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+  }
+}
+</style>
+</head>
+<body>
+<!-- Kommentera gärna i din kod-->
+
+<div class="header">
+  <h1>Mammas Pizaria</h1>
+ 
+</div>
+
+<div class="topnav">
+  <a href="index.html">Hem</a>
+  <a href="Meny.html">Meny</a>
+  <a href="Om.html">Om oss</a>
+  <a href="Hitta.html">Hitta oss</a>
+  <a href="Boka.html" style="float:right">Boka nu!</a>
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card">
+      <h2>Boka in dig här! </h2>
+      
+      <form action="/action_page.php">
+ 
+      <label for="fname">Namn för bordet. </label><br>
+      <input type="text" id="fname" name="fname"placeholder="Din name.."><br><br>
+      <label for="fname">Telefon eller e-post.</label><br>
+      <input type="text" id="fname" name="fname"placeholder="exempel.gmal.com"><br><br>
+      <label for="fname">några önkemål?</label><br>
+      <input type="text" id="fname" name="fname"placeholder="ex.jag kan inte äta ost"><br><br>
+      <label for="country">Hur många kommer?(max 12)</label>
+      <select id="country" name="country">
+        <option value="australia">1-2</option>
+        <option value="canada">3-4</option>
+        <option value="usa">5-6</option>
+        <option value="usa">7-8</option>
+        <option value="usa">9-12</option>
+      </select>
+      <label for="fname">vilken dag?</label><br>
+      <input type="date" id="dag" name="Vilken dag"><br><br>
+      <label for="fname">skriv in tiden som skulle passa bäst med dig:</label><br>
+      <input type="text" id="fname" name="fname"placeholder="17:30"><br><br>
+      <input type="submit">
+    </div>
+    
+  </div>
+  <div class="rightcolumn">
+    <div class="card">
+      <h2>Dina Chefs</h2>
+      <img src="logotype.png" alt="the logo, a writen Mammas Pizaria med en bild av en rinade pizza sclise" style="height: 150px;">
+      <p>varenda en av maten som serveeras är gjorde av menniskor som har arbetat MINST 10 år i matrelaterade jobb</p>
+    </div>
+    <div class="card">
+      <h3>Sugen på något sött?</h3>
+      <img src="dessert-2.jpg" alt="slushy" style="height: 100px;">
+      <br>
+      <img src="dessert-3.jpg" alt="kladdkaka" style="height: 100px;">
+      <br>
+      <img src="dessert-4.jpg" alt="glass" style="height: 100px;">
+
+    </div>
+    <div class="card">
+      <h3>Följ mig</h3>
+      <p>Följ mig på sociala medier för att få rabbatkåder för framtida köp.</p>
+      
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <h2><img src="socm.png" alt="social media" ></h2> <p>drotningsgatan 27 telefån 094294829</p>
+  <p>öppen tider mellan 8-16 på vardagar
+    	Mammas Pizaria &copy;
+  </p>
+</div>
+
+</body>
+</html>
+
